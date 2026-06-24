@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About &amp; Contact | Flavour Hub Kaduna</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="ABOUT.CSS">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-surface": "#31302d",
+                      "on-primary-fixed": "#3c0800",
+                      "on-secondary-fixed": "#2b1700",
+                      "on-secondary-container": "#6d4100",
+                      "surface-container-low": "#f6f3ee",
+                      "outline": "#8a726c",
+                      "tertiary-fixed": "#bdefbe",
+                      "secondary": "#885200",
+                      "inverse-on-surface": "#f3f0eb",
+                      "surface-tint": "#a23e24",
+                      "surface-bright": "#fcf9f4",
+                      "on-tertiary-fixed": "#002109",
+                      "primary": "#80260e",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-container": "#ffcbbe",
+                      "on-background": "#1c1c19",
+                      "secondary-fixed": "#ffddbb",
+                      "on-tertiary-container": "#b1e3b3",
+                      "surface-container": "#f0ede9",
+                      "primary-container": "#a03d23",
+                      "surface-variant": "#e5e2dd",
+                      "error-container": "#ffdad6",
+                      "background": "#fcf9f4",
+                      "on-surface": "#1c1c19",
+                      "on-error": "#ffffff",
+                      "surface-container-high": "#ebe8e3",
+                      "tertiary-container": "#3b6741",
+                      "outline-variant": "#ddc0b9",
+                      "tertiary-fixed-dim": "#a2d3a4",
+                      "surface-dim": "#dcdad5",
+                      "on-error-container": "#93000a",
+                      "secondary-container": "#fdaa45",
+                      "inverse-primary": "#ffb4a1",
+                      "surface-container-highest": "#e5e2dd",
+                      "on-surface-variant": "#57423d",
+                      "on-primary-fixed-variant": "#82270f",
+                      "on-secondary-fixed-variant": "#673d00",
+                      "on-primary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#24502c",
+                      "secondary-fixed-dim": "#ffb869",
+                      "primary-fixed": "#ffdbd2",
+                      "surface": "#fcf9f4",
+                      "tertiary": "#234f2b",
+                      "on-tertiary": "#ffffff",
+                      "primary-fixed-dim": "#ffb4a1",
+                      "error": "#ba1a1a",
+                      "on-secondary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "section-gap": "80px",
+                      "container-max-width": "1200px",
+                      "margin-desktop": "64px",
+                      "base": "8px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "headline-sm": ["EB Garamond"],
+                      "label-lg": ["Plus Jakarta Sans"],
+                      "headline-lg": ["EB Garamond"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "label-sm": ["Plus Jakarta Sans"],
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "headline-xl": ["EB Garamond"],
+                      "headline-md": ["EB Garamond"],
+                      "headline-xl-mobile": ["EB Garamond"],
+                      "body-sm": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "headline-sm": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-lg": ["36px", {"lineHeight": "44px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                      "headline-xl-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline sticky top-0 z-50">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max-width mx-auto">
+<div class="font-headline-lg text-headline-lg text-primary dark:text-primary-fixed-dim tracking-tight cursor-pointer">
+                Flavour Hub
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300 cursor-pointer active:opacity-80" href="INDEX.HTML">Menu</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300 cursor-pointer active:opacity-80" href="RESERVATION.HTML">Reservations</a>
+<a class="text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary dark:border-primary-fixed-dim pb-1 font-label-lg text-label-lg cursor-pointer active:opacity-80" href="ABOUT.HTML">About</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300 cursor-pointer active:opacity-80" href="ABOUT.HTML">Contact</a>
+</div>
+<a href="INDEX.HTML">
+<button class="bg-primary-container text-on-primary text-label-lg font-label-lg px-6 py-2.5 rounded-full clay-button-inner hover:brightness-110 transition-all active:scale-95">
+                Menu
+            </button>
+</a>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[614px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-50" data-alt="A cinematic, high-angle shot of a beautifully arranged Nigerian feast on a rustic wooden table in a high-end restaurant in Kaduna. Warm, golden sunlight streams through large windows, illuminating vibrant Jollof rice, grilled fish, and traditional spices. The atmosphere is sophisticated and welcoming, using a palette of rich clay reds and deep ochre tones to evoke a premium dining experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0SP5ZS5NO_h-HyR9m7mFC3d9md-89gLhO2qq19dYLcFKR7R7QSn9uw6FDVmw0ZuC4PLQ93AEnWQCp6odA2MXwX5n8X2GR532YSa-YZviw2gN_qnQjQQXFVxvHgZOljk3LxmjzpP2swiQVjhYojDMqTEVt-D2GkBB2yD7qG5T8PCOWHg6XrqHEIUbGoSrDcGVrO4-5DIXoCQjHSkZCistlkjc64z_BIgYu4_CZDPHEeifrwivrKJL5qbqUJTmV1TYgQFhFcy1KFMX0"/>
+</div>
+<div class="relative z-10 max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="max-w-2xl">
+<span class="text-primary-fixed font-label-lg text-label-lg tracking-[0.2em] uppercase mb-4 block">Our Heritage</span>
+<h1 class="font-headline-xl text-headline-xl md:text-headline-xl text-white mb-6">Bringing the Hearth of Kaduna to Your Table</h1>
+<p class="font-body-lg text-body-lg text-surface-container-low max-w-lg">A journey of authenticity, passion, and the vibrant flavours that define Northern Nigerian hospitality.</p>
+</div>
+</div>
+</section>
+<!-- Story Section - Asymmetric Bento -->
+<section class="py-section-gap max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Large Text Block -->
+<div class="md:col-span-7 flex flex-col justify-center order-2 md:order-1">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">The Flavour Hub Story</h2>
+<div class="space-y-6 font-body-md text-body-md text-on-surface-variant">
+<p>Born in the heart of Kaduna, Flavour Hub was founded with a single mission: to elevate traditional Nigerian cuisine into a world-class dining experience without losing its soulful essence.</p>
+<p>Our kitchen is a tribute to the diverse culinary tapestry of Kaduna. We source our ingredients from local markets, working closely with farmers who have preserved the secrets of authentic spices for generations. Every dish tells a story of heritage—from the smoky aroma of perfectly grilled Suya to the rich, complex depths of our signature Miyan Kuka.</p>
+<p>We believe that dining is more than just a meal; it's a celebration of community. At Flavour Hub, we provide a "digital hearth"—a space where modern sophistication meets the grounded warmth of traditional African hospitality.</p>
+</div>
+<div class="mt-10 flex gap-12">
+<div>
+<div class="font-headline-md text-headline-md text-secondary">15+</div>
+<div class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Years of Tradition</div>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-secondary">40+</div>
+<div class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Secret Spices</div>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-secondary">100%</div>
+<div class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Local Sourcing</div>
+</div>
+</div>
+</div>
+<!-- Image Cluster -->
+<div class="md:col-span-5 grid grid-cols-2 gap-4 order-1 md:order-2">
+<div class="col-span-2 rounded-xl overflow-hidden aspect-video spice-shadow">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of a professional chef's hands delicately garnishing a modern Nigerian dish with fresh herbs and vibrant spices. The lighting is focused and moody, highlighting the textures of the food and the high-quality ingredients. The background is a clean, premium kitchen environment that reflects Flavour Hub's commitment to culinary excellence and authentic Nigerian flavours." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7iANAdPLiMgS2HnHVzsb2Ab3v9LofHDLfjAOUh2A8xoFHTBoTUQTehI8dz7rj7ciHwlSnguyS8g0mlCSSyB-P4TgBqCZBn_jLJyp7DCNIfzRrtBVIgKmsfrDY_lOk3xZXXEmqPC5iie24lGxVzDV7g7Fabgi46kBIWAWiXK75SdaPOnLgq9rqf9FPs-llV6MZJDX_i4kNSo6vfUcRii3iCwYqS_LJEq6DZzM6ISC_M5WZ6RYYHG4D_IEeS87dFbNnT2CjJ2nwnRYe"/>
+</div>
+<div class="rounded-xl overflow-hidden aspect-square spice-shadow">
+<img class="w-full h-full object-cover" data-alt="Traditional Nigerian clay pots and handcrafted wooden utensils arranged in a stylish, modern restaurant setting. The warm clay tones are complemented by soft, ambient lighting, creating a tactile and organic feel that bridges traditional heritage with contemporary premium design. The overall mood is welcoming and grounded in Kaduna's rich cultural history." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2mXmutcoOy0dS1yKWpWWCrEXgoxMAr_8sERXGrndIvq66zBLKrsMXNor2ky3F1SAmNo-lcw_X9nZG-J_UEPfbrFjyevzCWQ96zakgux_6SgsvTbwT9ggm90clh53DbqXJFqR9G0qHzmRj8pmzRmZVq-Y06mddaa2ytlpnY5uMXwVwQq0W8doCA9UchxV_kef5ZGPMvf2cPjo17Y6DjxurVHPFRJN_3pu5ehTuo4ZjPyfoQlzzG9dT-PwXqP8tZqiXBkiWHCfOMJei"/>
+</div>
+<div class="rounded-xl overflow-hidden aspect-square spice-shadow bg-primary flex items-center justify-center p-8 text-center">
+<p class="font-headline-sm text-headline-sm text-on-primary">"Taste the soul of Kaduna in every bite."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="bg-surface-container py-section-gap overflow-hidden">
+<div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<!-- Contact Information -->
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">Get in Touch</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-12">Reservations are highly recommended for evening dining. We look forward to hosting you.</p>
+<div class="space-y-8">
+<div class="flex items-start gap-6 group">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary shrink-0 transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">Our Address</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                                        42 Independence Way,<br/>
+                                        Kaduna Central, Kaduna State,<br/>
+                                        Nigeria
+                                    </p>
+</div>
+</div>
+<div class="flex items-start gap-6 group">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary shrink-0 transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">Phone</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                        +234 8082473725<br/>
+                                        +234 7088517233
+                                    </p>
+</div>
+</div>
+<div class="flex items-start gap-6 group">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary shrink-0 transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">Email</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                        hello@flavourhubkaduna.com<br/>
+                                        reservations@flavourhubkaduna.com
+                                    </p>
+</div>
+</div>
+</div>
+<!-- Contact Form - Modern-Tactile -->
+<div class="mt-16 bg-surface p-8 rounded-xl spice-shadow border border-outline-variant">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="font-label-sm text-label-sm text-outline uppercase mb-2 block">Name</label>
+<input class="w-full bg-surface-container border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary transition-colors py-2 px-0" placeholder="Your name" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-outline uppercase mb-2 block">Email</label>
+<input class="w-full bg-surface-container border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary transition-colors py-2 px-0" placeholder="your@email.com" type="email"/>
+</div>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-outline uppercase mb-2 block">Message</label>
+<textarea class="w-full bg-surface-container border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary transition-colors py-2 px-0 resize-none" placeholder="Tell us about your visit..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-4 rounded-full clay-button-inner hover:brightness-110 transition-all flex items-center justify-center gap-2" type="submit">
+                                    Send Message
+                                    <span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+</form>
+</div>
+</div>
+<!-- Map Section -->
+<div class="h-full min-h-[600px] rounded-2xl overflow-hidden relative spice-shadow border border-outline-variant">
+<!-- Simulated Interactive Map -->
+<div class="absolute inset-0 bg-surface-container-high flex flex-col">
+<div class="flex-grow relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-30" data-location="Kaduna, Nigeria" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCszrLnHqoyp1yxPKLg6Juof2auy95EClD8SEIXaay3b6Z_qISyNwcydT2tvFi2iOECgXS5euNbil3pY8wBe1K3fOokHJ2G1uL8f6m_palDIZzNCzTxQ2d1Tg3UUqb52okvcE_zDskbzkDN2_QacOHSsF7ZrK0vEMY2PbD5rxVUA9cMVZFeF9377j9OVJ3hBfGeSx6z-N0hgnyEwi7_E18n0CV3-kDENZm9ms3reA2Ii4yhxHq4kI61xsLKx9av4dPPucq1rMJjOwlU"/>
+<!-- Custom Map Marker -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+<div class="bg-primary text-on-primary px-4 py-2 rounded-full font-label-lg text-label-lg spice-shadow animate-bounce mb-2">
+                                        Flavour Hub
+                                    </div>
+<div class="w-4 h-4 bg-primary rounded-full ring-4 ring-primary/20"></div>
+</div>
+<!-- Map Controls -->
+<div class="absolute bottom-6 right-6 flex flex-col gap-2">
+<button class="w-10 h-10 bg-surface rounded-lg spice-shadow flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+<button class="w-10 h-10 bg-surface rounded-lg spice-shadow flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">remove</span>
+</button>
+</div>
+</div>
+<!-- Location Prompt -->
+<div class="p-6 bg-surface flex items-center justify-between border-t border-outline-variant">
+<div>
+<h5 class="font-label-lg text-label-lg text-primary">Kaduna Central</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Open daily: 10:00 AM - 11:00 PM</p>
+</div>
+<button class="text-primary font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 hover:translate-x-1 transition-transform">
+                                    Get Directions <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest">
+<div class="w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-base max-w-container-max-width mx-auto">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="font-headline-sm text-headline-sm text-inverse-on-surface dark:text-on-surface">Flavour Hub Kaduna</div>
+<p class="font-body-sm text-body-sm text-surface-variant dark:text-on-surface-variant">© 2026 Flavour Hub Kaduna. Authentic Nigerian Dining.</p>
+</div>
+<div class="flex gap-8 mt-8 md:mt-0">
+<a class="text-surface-variant dark:text-on-surface-variant font-body-sm text-body-sm hover:text-primary-fixed-dim dark:hover:text-primary transition-all" href="#">Privacy Policy</a>
+<a class="text-surface-variant dark:text-on-surface-variant font-body-sm text-body-sm hover:text-primary-fixed-dim dark:hover:text-primary transition-all" href="#">Terms of Service</a>
+<a class="text-surface-variant dark:text-on-surface-variant font-body-sm text-body-sm hover:text-primary-fixed-dim dark:hover:text-primary transition-all" href="#">Careers</a>
+</div>
+<div class="flex gap-4 mt-8 md:mt-0">
+<a class="w-10 h-10 rounded-full border border-outline flex items-center justify-center text-inverse-on-surface hover:bg-primary-container transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline flex items-center justify-center text-inverse-on-surface hover:bg-primary-container transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interactions for tactile feel
+        document.querySelectorAll('input, textarea').forEach(el => {
+            el.addEventListener('focus', () => {
+                el.parentElement.querySelector('label').style.color = '#80260e';
+            });
+            el.addEventListener('blur', () => {
+                el.parentElement.querySelector('label').style.color = '#8a726c';
+            });
+        });
+
+        // Sticky header opacity change on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('spice-shadow');
+                header.style.backgroundColor = 'rgba(252, 249, 244, 0.95)';
+                header.style.backdropFilter = 'blur(8px)';
+            } else {
+                header.classList.remove('spice-shadow');
+                header.style.backgroundColor = 'var(--surface)';
+                header.style.backdropFilter = 'none';
+            }
+        });
+    </script>
+</body></html>

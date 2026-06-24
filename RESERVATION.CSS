@@ -1,0 +1,22 @@
+.material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .spice-shadow {
+            box-shadow: 0 10px 30px -10px rgba(45, 41, 38, 0.08);
+        }
+        .bg-clay-gradient {
+            background: linear-gradient(135deg, #80260e 0%, #a03d23 100%);
+        }
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-bottom: 2px solid #80260e !important;
+            box-shadow: none !important;
+        }
+        .dot-leader {
+            flex-grow: 1;
+            border-bottom: 1px dotted #8a726c;
+            margin: 0 8px;
+            margin-bottom: 6px;
+        }

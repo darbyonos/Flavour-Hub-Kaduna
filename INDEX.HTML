@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu | Flavour Hub Kaduna</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link rel="stylesheet" href="INDEX.CSS">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#31302d",
+                    "on-primary-fixed": "#3c0800",
+                    "on-secondary-fixed": "#2b1700",
+                    "on-secondary-container": "#6d4100",
+                    "surface-container-low": "#f6f3ee",
+                    "outline": "#8a726c",
+                    "tertiary-fixed": "#bdefbe",
+                    "secondary": "#885200",
+                    "inverse-on-surface": "#f3f0eb",
+                    "surface-tint": "#a23e24",
+                    "surface-bright": "#fcf9f4",
+                    "on-tertiary-fixed": "#002109",
+                    "primary": "#80260e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-background": "#1c1c19",
+                    "secondary-fixed": "#ffddbb",
+                    "on-tertiary-container": "#b1e3b3",
+                    "surface-container": "#f0ede9",
+                    "primary-container": "#a03d23",
+                    "surface-variant": "#e5e2dd",
+                    "error-container": "#ffdad6",
+                    "background": "#fcf9f4",
+                    "on-surface": "#1c1c19",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#ebe8e3",
+                    "tertiary-container": "#3b6741",
+                    "outline-variant": "#ddc0b9",
+                    "tertiary-fixed-dim": "#a2d3a4",
+                    "surface-dim": "#dcdad5",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#fdaa45",
+                    "inverse-primary": "#ffb4a1",
+                    "surface-container-highest": "#e5e2dd",
+                    "on-surface-variant": "#57423d",
+                    "on-primary-fixed-variant": "#82270f",
+                    "on-secondary-fixed-variant": "#673d00",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#24502c",
+                    "secondary-fixed-dim": "#ffb869",
+                    "primary-fixed": "#ffdbd2",
+                    "surface": "#fcf9f4",
+                    "tertiary": "#234f2b",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#ffb4a1",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "80px",
+                    "container-max-width": "1200px",
+                    "margin-desktop": "64px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["EB Garamond"],
+                    "label-lg": ["Plus Jakarta Sans"],
+                    "headline-lg": ["EB Garamond"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-xl": ["EB Garamond"],
+                    "headline-md": ["EB Garamond"],
+                    "headline-xl-mobile": ["EB Garamond"],
+                    "body-sm": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-sm": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["36px", {"lineHeight": "44px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "headline-xl-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-surface/95 backdrop-blur-sm border-b border-outline-variant">
+<nav class="max-w-container-max-width mx-auto flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4">
+<a class="font-headline-lg text-headline-lg text-primary tracking-tight" href="#">Flavour Hub</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-lg text-label-lg" href="#">Menu</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-300" href="RESERVATION.HTML">Reservations</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-300" href="ABOUT.HTML">About</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-300" href="ABOUT.HTML">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-label-lg text-label-lg spice-shadow hover:bg-primary-container hover:text-on-primary-container transition-all active:opacity-80">
+                Order Now
+            </button>
+</nav>
+</header>
+<main class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<!-- Hero Section -->
+<section class="mb-section-gap">
+<div class="relative overflow-hidden rounded-xl h-[400px] mb-8">
+<img alt="Premium Jollof Rice" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOZ1FThxpsC5M6UzZOhSFKKXjCOtEkfqGsb0XzF30g3GsyuaSW8huAZsRI9ekk2oitN6HZ6CyUMh4-9DwpvF4x-XG5_wRNTgdkasL7G5lrRaG0S631mTKzGOwe2oLI5WTJ0pBcc7kExWtjy9EMN3sBOiJu2PT6z86rpI9UNVwe_0yp5b6uqK-VdIBZvZT4weNcO4hn3fRKJi9xaYzaNO_VaLd3APEehmQk7PtzyA6QyfaL8jp8hbkCIVesD51-2dissLRWOYkBz2y5"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent flex items-end p-8 md:p-12">
+<div class="max-w-2xl">
+<span class="inline-block bg-secondary text-on-secondary px-3 py-1 rounded-full text-label-sm font-label-sm mb-4">OUR PHILOSOPHY</span>
+<h1 class="text-headline-xl-mobile md:text-headline-xl font-headline-xl text-inverse-on-surface mb-2">Authentic Kaduna Soul</h1>
+<p class="text-inverse-on-surface/90 font-body-lg text-body-lg">Where traditional Nigerian recipes meet modern culinary excellence. Hand-crafted daily for your delight.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Categories -->
+<div class="grid grid-cols-1 gap-section-gap">
+<!-- Category: Rice Classics -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start" id="rice-classics">
+<div class="lg:col-span-5 sticky top-32">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Rice Classics</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">The cornerstone of West African dining. Our grains are parboiled to perfection and infused with aromatic spices that define the Flavour Hub experience.</p>
+<div class="aspect-square rounded-xl overflow-hidden spice-shadow rotate-1 hidden lg:block">
+<img alt="Close up of Jollof Rice" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOZ1FThxpsC5M6UzZOhSFKKXjCOtEkfqGsb0XzF30g3GsyuaSW8huAZsRI9ekk2oitN6HZ6CyUMh4-9DwpvF4x-XG5_wRNTgdkasL7G5lrRaG0S631mTKzGOwe2oLI5WTJ0pBcc7kExWtjy9EMN3sBOiJu2PT6z86rpI9UNVwe_0yp5b6uqK-VdIBZvZT4weNcO4hn3fRKJi9xaYzaNO_VaLd3APEehmQk7PtzyA6QyfaL8jp8hbkCIVesD51-2dissLRWOYkBz2y5"/>
+</div>
+</div>
+<div class="lg:col-span-7 space-y-8">
+<!-- Menu Item -->
+<div class="group cursor-default">
+<div class="flex items-end mb-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Premium Jollof Rice</h3>
+<div class="dot-leader"></div>
+<span class="font-headline-sm text-headline-sm text-secondary">₦4,500</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">Slow-cooked long grain rice in a rich tomato, bell pepper, and scotch bonnet base. Served with your choice of protein.</p>
+</div>
+<div class="group">
+<div class="flex items-end mb-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Signature Fried Rice</h3>
+<div class="dot-leader"></div>
+<span class="font-headline-sm text-headline-sm text-secondary">₦4,800</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">Savory rice tossed with garden peas, sweet corn, spring onions, and our secret blend of northern spices.</p>
+</div>
+<div class="group">
+<div class="flex items-end mb-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Coconut Infused Rice</h3>
+<div class="dot-leader"></div>
+<span class="font-headline-sm text-headline-sm text-secondary">₦5,200</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">Fragrant rice cooked in fresh coconut milk, garnished with toasted coconut flakes and diced plantains.</p>
+</div>
+<div class="group">
+<div class="flex items-end mb-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">White Rice &amp; Native Stew</h3>
+<div class="dot-leader"></div>
+<span class="font-headline-sm text-headline-sm text-secondary">₦4,200</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">Steamed Basmati rice served with our heritage palm oil stew, chunky beef, and smoked fish.</p>
+</div>
+</div>
+</section>
+<!-- Category: Local Delicacies -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start" id="local-delicacies">
+<div class="lg:col-span-7 order-2 lg:order-1 space-y-8">
+<div class="group">
+<div class="flex items-end mb-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ewa Agoyin Special</h3>
+<div class="dot-leader"></div>
+<span class="font-headline-sm text-headline-sm text-secondary">₦3,800</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">Mashed honey beans served with our legendary burnt pepper sauce and spicy fried plantains.</p>
+</div>
+<div class="group">
+<div class="flex items-end mb-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Yam Porridge (Asaro)</h3>
+<div class="dot-leader"></div>
+<span class="font-headline-sm text-headline-sm text-secondary">₦4,000</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">Tender yam cubes in a rich herb-infused sauce with spinach and crayfish bits.</p>
+</div>
+<div class="group">
+<div class="flex items-end mb-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Nkwobi</h3>
+<div class="dot-leader"></div>
+<span class="font-headline-sm text-headline-sm text-secondary">₦6,500</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">Cow foot cooked in a spicy palm oil paste, garnished with utazi leaves and onion rings.</p>
+</div>
+<div class="group">
+<div class="flex items-end mb-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Traditional Isi Ewu</h3>
+<div class="dot-leader"></div>
+<span class="font-headline-sm text-headline-sm text-secondary">₦8,500</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">A celebratory dish of goat head prepared in a rich, thick, spiced sauce. A true delicacy.</p>
+</div>
+</div>
+<div class="lg:col-span-5 order-1 lg:order-2 sticky top-32">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4 text-right">Local Delicacies</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 text-right leading-relaxed">Exploring the rich diversity of Nigerian textures. From the smoky depth of Ewa Agoyin to the celebratory Isi Ewu, every dish tells a story.</p>
+<div class="aspect-video rounded-xl overflow-hidden spice-shadow -rotate-1 hidden lg:block">
+<img alt="Ewa Agoyin Plating" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCL9smHdprW7V_F4suMAni6jMvIYa6mZ66DQxnX0EqCfnJV49ka6_Aprtt_4UtKCatyTQZcn2zZmNplvBQd3h_S28ZKCFwmV9KhxbNbAwnZOll8d-o2e0VwwRU6C9A3jKGQDy0UjDXluVqgA_xeaIyzJUikr8sCrmNxdAy4GVTmi2q4F5qVydOPRMJCLBY5r_hMXajbEsn34ekKLXPx2NoFL-zljBI12DKN1cNQIBHeuWj5FjTvP7LamO3LcLNopeA1wlHD91eq5xRA"/>
+</div>
+</div>
+</section>
+<!-- Category: Soups & Swallows -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start" id="soups-swallows">
+<div class="lg:col-span-5 sticky top-32">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">restaurant_menu</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Soups &amp; Swallows</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">The ultimate Nigerian comfort food experience. Choose your soup and pair it with a handcrafted swallow made to order.</p>
+<div class="rounded-xl overflow-hidden spice-shadow hidden lg:block">
+<img alt="Egusi Soup with Pounded Yam" class="w-full h-[500px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCF2J6XlRB7eAkKHJXcUx-AIEuWx2uIRImxjwsKJX6NSfi67U0LSRaNC0eIwwBp_0x5vKS111lVa8fQceygD-0__CUMWAkpCNufKUaQbSD5LMgvnT1IetyjTggzzcCx_ufrJYzit5HePrJfFlOX5Ywru8vr8G8BtOSQfHuHiAg4Vdy8oUfrB-f7IIo0z1DYfpVuOzseD4ExN_y3GWMvnwKUQh2n9fwB_gBp2P-Xy-nYjjPgm5CmbIQwigX-O5ZiZkmrKZn3NJJY6PPs"/>
+</div>
+</div>
+<div class="lg:col-span-7">
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant space-y-12">
+<div>
+<h4 class="font-label-sm text-label-sm text-secondary tracking-[0.2em] mb-6">STEP 1: CHOOSE YOUR SOUP</h4>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="group">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Egusi Soup</h3>
+<p class="text-body-sm text-on-surface-variant">Melon seed soup with bitter leaf.</p>
+<span class="text-secondary font-bold">₦5,500</span>
+</div>
+<div class="group">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Efo Riro</h3>
+<p class="text-body-sm text-on-surface-variant">Rich spinach and locust bean soup.</p>
+<span class="text-secondary font-bold">₦6,000</span>
+</div>
+<div class="group">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Afang Soup</h3>
+<p class="text-body-sm text-on-surface-variant">Cross River specialty with wild leaves.</p>
+<span class="text-secondary font-bold">₦6,500</span>
+</div>
+<div class="group">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Okra Seafood</h3>
+<p class="text-body-sm text-on-surface-variant">Fresh seafood okra with prawns.</p>
+<span class="text-secondary font-bold">₦7,000</span>
+</div>
+</div>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-secondary tracking-[0.2em] mb-6">STEP 2: CHOOSE YOUR SWALLOW</h4>
+<div class="flex flex-wrap gap-4">
+<span class="px-6 py-3 bg-surface-container-highest border border-outline rounded-full font-label-lg text-label-lg hover:bg-primary hover:text-on-primary cursor-pointer transition-colors">Pounded Yam</span>
+<span class="px-6 py-3 bg-surface-container-highest border border-outline rounded-full font-label-lg text-label-lg hover:bg-primary hover:text-on-primary cursor-pointer transition-colors">Amala (Dark Yam)</span>
+<span class="px-6 py-3 bg-surface-container-highest border border-outline rounded-full font-label-lg text-label-lg hover:bg-primary hover:text-on-primary cursor-pointer transition-colors">Eba (Cassava)</span>
+<span class="px-6 py-3 bg-surface-container-highest border border-outline rounded-full font-label-lg text-label-lg hover:bg-primary hover:text-on-primary cursor-pointer transition-colors">Wheat</span>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="text-body-sm text-on-surface-variant italic">All soups are served with Assorted Meats (Beef, Shaki, Ponmo) and Stock Fish. Extra proteins available on request.</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Bottom Action Bar (Mobile Only) -->
+<div class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-inverse-surface text-inverse-on-surface px-8 py-4 rounded-full flex items-center gap-6 shadow-2xl">
+<button class="flex flex-col items-center gap-1">
+    <a href="INDEX.HTML">
+<span class="material-symbols-outlined text-primary-fixed">menu_book</span>
+    </a>
+<span class="text-[10px] font-label-sm uppercase">Menu</span>
+</button>
+<button  href="RESERVATION.HTML" class="flex flex-col items-center gap-1 opacity-60">
+    <a href="RESERVATION.HTML">
+<span class="material-symbols-outlined">event</span>
+    </a>
+<span class="text-[10px] font-label-sm uppercase">Book</span>
+</button>
+<button  href="ABOUT.HTML" class="flex flex-col items-center gap-1 opacity-60">
+    <a href="ABOUT.HTML">
+<span class="material-symbols-outlined">location_on</span>
+    </a>
+<span class="text-[10px] font-label-sm uppercase">About</span>
+</button>
+</div>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-on-primary-container">
+<div class="max-w-container-max-width mx-auto py-16 px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-inverse-on-surface mb-6">Flavour Hub</h3>
+<p class="font-body-sm text-body-sm text-surface-variant max-w-xs leading-relaxed">
+                        Redefining Northern Nigerian hospitality one plate at a time. Visit us in Kaduna for an unforgettable dining experience.
+                    </p>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-inverse-on-surface mb-6">Contact Us</h4>
+<ul class="space-y-3 font-body-sm text-body-sm text-surface-variant">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm">call</span>
+                            +234 82473725
+                        </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm">mail</span>
+                            hello@flavourhubkaduna.com
+                        </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                            Independence Way, Kaduna State
+                        </li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-inverse-on-surface mb-6">Follow Our Journey</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container-low/10 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-inverse-on-surface">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-low/10 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-inverse-on-surface">alternate_email</span>
+</a>
+</div>
+</div>
+</div>
+<div class="pt-12 border-t border-surface-container-low/10 flex flex-col md:row justify-between items-center gap-base">
+<p class="font-body-sm text-body-sm text-surface-variant">© 2026 Flavour Hub Kaduna. Authentic Nigerian Dining.</p>
+<div class="flex gap-8">
+<a class="text-surface-variant hover:text-primary transition-all font-body-sm text-body-sm" href="#">Privacy Policy</a>
+<a class="text-surface-variant hover:text-primary transition-all font-body-sm text-body-sm" href="#">Terms of Service</a>
+<a class="text-surface-variant hover:text-primary transition-all font-body-sm text-body-sm" href="#">Careers</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll for nav links if needed
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple animation on scroll reveal
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

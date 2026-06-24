@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reservations | Flavour Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link rel="stylesheet" href="RESERVATION.CSS">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#31302d",
+                    "on-primary-fixed": "#3c0800",
+                    "on-secondary-fixed": "#2b1700",
+                    "on-secondary-container": "#6d4100",
+                    "surface-container-low": "#f6f3ee",
+                    "outline": "#8a726c",
+                    "tertiary-fixed": "#bdefbe",
+                    "secondary": "#885200",
+                    "inverse-on-surface": "#f3f0eb",
+                    "surface-tint": "#a23e24",
+                    "surface-bright": "#fcf9f4",
+                    "on-tertiary-fixed": "#002109",
+                    "primary": "#80260e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#ffcbbe",
+                    "on-background": "#1c1c19",
+                    "secondary-fixed": "#ffddbb",
+                    "on-tertiary-container": "#b1e3b3",
+                    "surface-container": "#f0ede9",
+                    "primary-container": "#a03d23",
+                    "surface-variant": "#e5e2dd",
+                    "error-container": "#ffdad6",
+                    "background": "#fcf9f4",
+                    "on-surface": "#1c1c19",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#ebe8e3",
+                    "tertiary-container": "#3b6741",
+                    "outline-variant": "#ddc0b9",
+                    "tertiary-fixed-dim": "#a2d3a4",
+                    "surface-dim": "#dcdad5",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#fdaa45",
+                    "inverse-primary": "#ffb4a1",
+                    "surface-container-highest": "#e5e2dd",
+                    "on-surface-variant": "#57423d",
+                    "on-primary-fixed-variant": "#82270f",
+                    "on-secondary-fixed-variant": "#673d00",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#24502c",
+                    "secondary-fixed-dim": "#ffb869",
+                    "primary-fixed": "#ffdbd2",
+                    "surface": "#fcf9f4",
+                    "tertiary": "#234f2b",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#ffb4a1",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "80px",
+                    "container-max-width": "1200px",
+                    "margin-desktop": "64px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["EB Garamond"],
+                    "label-lg": ["Plus Jakarta Sans"],
+                    "headline-lg": ["EB Garamond"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-xl": ["EB Garamond"],
+                    "headline-md": ["EB Garamond"],
+                    "headline-xl-mobile": ["EB Garamond"],
+                    "body-sm": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-sm": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["36px", {"lineHeight": "44px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "headline-xl-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface border-b border-outline-variant">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max-width mx-auto">
+<div class="font-headline-lg text-headline-lg text-primary tracking-tight">Flavour Hub</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-300" href="INDEX.HTML">Menu</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-lg text-label-lg" href="#">Reservations</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-300" href="ABOUT.HTML">About</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-300" href="ABOUT.HTML">Contact</a>
+</div>
+<a href="INDEX.HTML">
+<button class="bg-primary-container text-on-primary text-label-lg px-6 py-2 rounded-full spice-shadow hover:opacity-90 active:opacity-80 transition-all font-label-lg">
+                Menu
+            </button>
+</a>
+</nav>
+</header>
+<main class="pt-32 pb-section-gap">
+<div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Hero Section / Headline -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl">
+<span class="text-primary font-label-lg tracking-widest uppercase mb-4 block">Experience Kaduna's Best</span>
+<h1 class="font-headline-xl text-headline-xl md:text-headline-xl mb-6">Reserve Your Experience</h1>
+<p class="text-on-surface-variant text-body-lg max-w-xl">
+                            Join us for an unforgettable journey through Northern Nigerian flavours. Whether it's an intimate dinner or a grand celebration, your table awaits.
+                        </p>
+</div>
+<div class="hidden lg:block">
+<div class="p-4 bg-surface-container-high rounded-xl border border-outline-variant">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary" data-icon="location_on">location_on</span>
+<span class="font-label-lg">Kaduna, Nigeria</span>
+</div>
+<p class="text-body-sm text-on-surface-variant">Plot 14, Independence Way, Kaduna Central.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Reservation Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Reservation Form Card -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-8 md:p-12 rounded-xl spice-shadow border border-outline-variant/30">
+<form action="#" class="space-y-10" method="POST">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter gap-y-10">
+<!-- Date Selection -->
+<div class="relative">
+<label class="block text-label-sm text-on-surface-variant mb-2 font-bold uppercase tracking-tighter" for="date">Preferred Date</label>
+<div class="flex items-center">
+<span class="material-symbols-outlined absolute left-0 text-primary" data-icon="calendar_today">calendar_today</span>
+<input class="w-full bg-surface-container-low border-b-2 border-outline-variant px-8 py-3 focus:bg-white transition-all text-body-md" id="date" name="date" required="" type="date"/>
+</div>
+</div>
+<!-- Time Selection -->
+<div class="relative">
+<label class="block text-label-sm text-on-surface-variant mb-2 font-bold uppercase tracking-tighter" for="time">Preferred Time</label>
+<div class="flex items-center">
+<span class="material-symbols-outlined absolute left-0 text-primary" data-icon="schedule">schedule</span>
+<select class="w-full bg-surface-container-low border-b-2 border-outline-variant px-8 py-3 focus:bg-white transition-all text-body-md appearance-none" id="time" name="time" required="">
+<option value="">Select Time Slot</option>
+<option>12:00 PM</option>
+<option>1:30 PM</option>
+<option>6:00 PM</option>
+<option>7:30 PM</option>
+<option>9:00 PM</option>
+</select>
+</div>
+</div>
+<!-- Guest Selection -->
+<div class="relative">
+<label class="block text-label-sm text-on-surface-variant mb-2 font-bold uppercase tracking-tighter" for="guests">Number of Guests</label>
+<div class="flex items-center">
+<span class="material-symbols-outlined absolute left-0 text-primary" data-icon="group">group</span>
+<select class="w-full bg-surface-container-low border-b-2 border-outline-variant px-8 py-3 focus:bg-white transition-all text-body-md appearance-none" id="guests" name="guests" required="">
+<option value="2">2 People</option>
+<option value="4">4 People</option>
+<option value="6">6 People</option>
+<option value="8+">8+ (Large Party)</option>
+</select>
+</div>
+</div>
+<!-- Occasion -->
+<div class="relative">
+<label class="block text-label-sm text-on-surface-variant mb-2 font-bold uppercase tracking-tighter" for="occasion">Occasion (Optional)</label>
+<div class="flex items-center">
+<span class="material-symbols-outlined absolute left-0 text-primary" data-icon="celebration">celebration</span>
+<input class="w-full bg-surface-container-low border-b-2 border-outline-variant px-8 py-3 focus:bg-white transition-all text-body-md" id="occasion" name="occasion" placeholder="Birthday, Anniversary..." type="text"/>
+</div>
+</div>
+</div>
+<!-- Special Requests -->
+<div class="relative">
+<label class="block text-label-sm text-on-surface-variant mb-2 font-bold uppercase tracking-tighter" for="requests">Special Requests</label>
+<textarea class="w-full bg-surface-container-low border-b-2 border-outline-variant py-3 px-2 focus:bg-white transition-all text-body-md resize-none" id="requests" name="requests" placeholder="Allergies, seating preferences, or special notes..." rows="3"></textarea>
+</div>
+<button class="w-full py-5 bg-clay-gradient text-on-primary font-label-lg rounded-lg spice-shadow hover:scale-[1.02] active:scale-100 transition-all flex justify-center items-center gap-3" type="submit">
+                            Confirm Reservation Request
+                            <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+</div>
+<!-- Info Column -->
+<div class="lg:col-span-5 flex flex-col gap-gutter">
+<!-- Atmospheric Image Card -->
+<div class="h-64 md:h-80 rounded-xl overflow-hidden relative group">
+<img alt="Luxury Dining Setting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A premium high-end restaurant interior in Kaduna featuring warm, dim lighting and authentic Nigerian artisanal decor. Large arched windows overlook a serene courtyard at dusk. The table is set with elegant clay-toned ceramics and polished bronze cutlery, creating a welcoming and prestige dining atmosphere with a sophisticated modern-tactile aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEyWAHUZK7acQzNgSo5JdeYGrjGk-yK7cOMmc1_xM9XAPqXrsu0ZNVNNGfrtYe0c5uweSMCo02mZyBWIzjKRqDyo2g2qYK-Kh-kiq5dWyCVmRDXz-64MB2Sr0VRmXwdRrBB3--bZ4m8CJ4nkGg3e5d0kNAFS7m7RIm8JoPTOhjNn1pFjx2UPbZt4jJ1qtCwDHqnCGIvpwCtHS8TIfwin5WhN1cfiVKxwoDZq3mmaaqLWZshfXyQ2UnTj18blAG6SST0ky4v0CZSbsC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 to-transparent flex items-end p-8">
+<div class="text-white">
+<h3 class="font-headline-sm text-headline-sm">The Chef's Table</h3>
+<p class="text-body-sm opacity-80">Our most exclusive experience, available by request.</p>
+</div>
+</div>
+</div>
+<!-- Dining Etiquette & Note Card -->
+<div class="bg-primary/5 p-8 rounded-xl border border-primary/10 flex-grow">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+                            Dining Etiquette
+                        </h3>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="check_circle" data-weight="fill">check_circle</span>
+<div>
+<p class="font-bold text-on-surface">Arrival &amp; Punctuality</p>
+<p class="text-body-sm text-on-surface-variant">We hold tables for 15 minutes past reservation time. Please call if you're running late.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="check_circle" data-weight="fill">check_circle</span>
+<div>
+<p class="font-bold text-on-surface">Dress Code</p>
+<p class="text-body-sm text-on-surface-variant">Smart-casual or traditional attire is encouraged to maintain our premium dining atmosphere.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="check_circle" data-weight="fill">check_circle</span>
+<div>
+<p class="font-bold text-on-surface">Our Kaduna Home</p>
+<p class="text-body-sm text-on-surface-variant">Located in the heart of Kaduna, our space celebrates local heritage. We are a smoke-free establishment.</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Small Map/Location Preview -->
+<div class="bg-surface-container-high rounded-xl p-6 flex items-center justify-between">
+<div>
+<p class="font-bold">Find Us</p>
+<p class="text-body-sm text-on-surface-variant">Kaduna Central, Nigeria</p>
+</div>
+<div class="w-16 h-16 rounded-full bg-white flex items-center justify-center border border-outline-variant overflow-hidden">
+<img alt="Map snippet" class="w-full h-full object-cover" data-location="Kaduna" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhwEDB8v9UvibU3SYUcWGETwltfEvH9noAll7XNLAva9xPPmw8d7oKd7AMK6XDlQ2vFA50tA9O7z8nawhiGOo67UKH71NQecNIjUdWd76GNTakYiR9ZGJL3qc6pNP3edBDlCIiP8F3Al082LHgIOIZCc-kUGU4XxuQH6VlRbVTkgvFdee27zLS22S3CPCaE_OqDfp1vKbnf5rBNsJ5MVa3qDHtFPG92QA4UiotE0bZyFKe_yh0b25WKheQfQ2sUTG2K-Z5A6nacW-K"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-base">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="font-headline-sm text-headline-sm text-inverse-on-surface">Flavour Hub</div>
+<p class="font-body-sm text-body-sm text-surface-variant text-center md:text-left">
+                © 2026 Flavour Hub Kaduna. Authentic Nigerian Dining.
+            </p>
+</div>
+<div class="flex gap-8 mt-8 md:mt-0">
+<a class="text-surface-variant hover:text-primary-fixed-dim transition-all text-body-sm" href="#">Privacy Policy</a>
+<a class="text-surface-variant hover:text-primary-fixed-dim transition-all text-body-sm" href="#">Terms of Service</a>
+<a class="text-surface-variant hover:text-primary-fixed-dim transition-all text-body-sm" href="#">Careers</a>
+</div>
+</footer>
+<!-- Interactive Layer: Simple Scroll Effect for Nav -->
+<script>
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('spice-shadow');
+            } else {
+                header.classList.remove('spice-shadow');
+            }
+        });
+
+        // Simple form validation micro-interaction
+        const form = document.querySelector('form');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = form.querySelector('button');
+            const originalContent = btn.innerHTML;
+            
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin" data-icon="progress_activity">progress_activity</span> Processing...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerHTML = '<span class="material-symbols-outlined" data-icon="done">done</span> Request Sent!';
+                btn.classList.replace('bg-clay-gradient', 'bg-tertiary-container');
+                setTimeout(() => {
+                    btn.innerHTML = originalContent;
+                    btn.classList.replace('bg-tertiary-container', 'bg-clay-gradient');
+                    btn.disabled = false;
+                    form.reset();
+                }, 3000);
+            }, 2000);
+        });
+    </script>
+</body></html>
